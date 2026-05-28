@@ -24,3 +24,11 @@ Nested git repos for contributing to OSS while keeping private notes versioned:
 - Bare public child repo for code (`github/.git` — bare clone of fork)
 - Worktrees for branch isolation (`worktrees/feature-a`, `worktrees/upstream-main`)
 - See also: `~/.claude/skills/git-bare-repo-worktrees.md` for reusable skill template
+
+### [.hammerspoon/](.hammerspoon/README.md)
+Chrome window manager via Hammerspoon:
+- `Cmd-1…9` — focus Nth Chrome window (9 = last); scoped to Chrome only
+- `Cmd-0` — interactive chooser with reordering, save/reset, ⌥↑/⌥↓ to move
+- `Cmd-Alt-Ctrl-H` — reload config
+- Window title cleanup, AXTitle support, persistent custom ordering
+- Installed via githome + symlink pattern (`~/.hammerspoon → .hammerspoon-macbook2`)
